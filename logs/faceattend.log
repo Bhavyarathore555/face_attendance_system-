@@ -1,0 +1,46 @@
+2026-06-08 21:35:14,325 [INFO] database: Database initialized at C:\Users\HP\Downloads\FaceAttend\FaceAttend\data\faceattend.db
+2026-06-08 21:36:52,480 [INFO] database: Database initialized at C:\Users\HP\Downloads\FaceAttend\FaceAttend\data\faceattend.db
+2026-06-08 21:41:00,808 [INFO] database: Database initialized at C:\Users\HP\Downloads\FaceAttend\FaceAttend\data\faceattend.db
+2026-06-08 21:53:41,212 [INFO] database: Database initialized at C:\Users\HP\Downloads\FaceAttend\FaceAttend\data\faceattend.db
+2026-06-08 22:08:29,180 [INFO] database: Database initialized at C:\Users\HP\Downloads\FaceAttend\FaceAttend\data\faceattend.db
+2026-06-08 22:09:49,168 [INFO] face_engine: Loaded 3 face encodings
+2026-06-08 22:09:49,910 [INFO] face_engine: Face engine started on camera 0
+2026-06-08 22:10:27,633 [INFO] face_engine: Face engine stopped
+2026-06-09 14:33:41,565 [INFO] database: Database initialized at C:\Users\HP\Downloads\FaceAttend\FaceAttend\data\faceattend.db
+2026-06-09 14:35:05,112 [INFO] face_engine: Loaded 3 face encodings
+2026-06-09 14:35:05,488 [INFO] face_engine: Face engine started on camera 0
+2026-06-09 14:35:18,500 [INFO] face_engine: Face engine stopped
+2026-06-09 14:37:44,992 [INFO] face_engine: Loaded 3 face encodings
+2026-06-09 14:37:45,265 [INFO] face_engine: Face engine started on camera 0
+2026-06-10 14:50:35,494 [INFO] database: Database initialized at C:\Users\HP\Downloads\FaceAttend\FaceAttend\data\faceattend.db
+2026-06-10 14:51:01,460 [INFO] face_engine: Loaded 3 face encodings
+2026-06-10 14:51:01,460 [ERROR] face_engine: OpenCV not available
+2026-06-10 14:51:13,143 [INFO] face_engine: Face engine stopped
+2026-06-10 14:58:12,752 [INFO] database: Database initialized at C:\Users\HP\Downloads\FaceAttend\FaceAttend\data\faceattend.db
+2026-06-10 14:59:02,507 [INFO] face_engine: Loaded 3 face encodings
+2026-06-10 14:59:03,253 [INFO] face_engine: Face engine started on camera 0
+2026-06-10 14:59:14,930 [INFO] face_engine: Face engine stopped
+2026-06-10 15:06:28,079 [INFO] reports_gen: PDF exported: C:\Users\HP\Downloads\FaceAttend\FaceAttend\reports\attendance_20260610_150628.pdf
+2026-06-10 16:03:41,447 [INFO] database: Database initialized at C:\Users\HP\Downloads\FaceAttend\FaceAttend\data\faceattend.db
+2026-06-10 16:04:48,922 [INFO] face_engine: Loaded 3 face encodings
+2026-06-10 16:04:49,051 [INFO] face_engine: Face engine started on camera 0
+2026-06-10 16:04:58,568 [INFO] face_engine: Face engine stopped
+2026-06-10 16:09:12,624 [INFO] database: Database initialized at C:\Users\HP\Downloads\FaceAttend\FaceAttend\data\faceattend.db
+2026-06-10 16:10:07,078 [INFO] face_engine: Loaded 4 face encodings
+2026-06-10 16:10:07,261 [INFO] face_engine: Face engine started on camera 0
+2026-06-10 16:10:13,690 [INFO] face_engine: Face engine stopped
+2026-06-10 16:19:39,338 [INFO] face_engine: Loaded 5 face encodings
+2026-06-10 16:19:39,493 [INFO] face_engine: Face engine started on camera 0
+2026-06-10 16:19:55,812 [INFO] face_engine: Face engine stopped
+2026-06-10 16:20:14,526 [INFO] face_engine: Loaded 5 face encodings
+2026-06-10 16:20:14,615 [INFO] face_engine: Face engine started on camera 0
+2026-06-10 16:20:27,961 [INFO] face_engine: Face engine stopped
+2026-06-10 16:35:45,581 [INFO] database: Database initialized at C:\Users\HP\Downloads\FaceAttend\FaceAttend\data\faceattend.db
+2026-06-16 14:20:14,411 [INFO] database: Database initialized at C:\Users\HP\Downloads\FaceAttend\FaceAttend\data\faceattend.db
+2026-06-16 14:48:01,784 [INFO] face_engine: Loaded 4 face encodings
+2026-06-16 14:48:02,478 [INFO] face_engine: Face engine started on camera 0
+2026-06-16 14:48:37,682 [INFO] face_engine: Face engine stopped
+2026-06-16 14:49:36,027 [INFO] face_engine: Loaded 5 face encodings
+2026-06-16 14:49:36,243 [INFO] face_engine: Face engine started on camera 0
+2026-06-16 14:49:46,968 [INFO] face_engine: Face engine stopped
+2026-06-25 15:15:11,279 [INFO] database: Database initialized at C:\Users\HP\Downloads\FaceAttend\FaceAttend\data\faceattend.db
